@@ -1,4 +1,4 @@
-# SpendLogger
+# LogIt
 
 A beautiful and intuitive expense tracking application built with **Flutter** and **Dart**.
 
