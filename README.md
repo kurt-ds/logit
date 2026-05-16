@@ -19,9 +19,9 @@ SpendLogger is a personal finance management app designed to help users track th
 ## Screenshots
 
 <div align="center">
-  <img src="screenshots/dashboard.png" width="30%" alt="Dashboard Screen" />
-  <img src="screenshots/add_expense.png" width="30%" alt="Add Expense Sheet" />
-  <img src="screenshots/analytics.png" width="30%" alt="Analytics Screen" />
+  <img src="screenshots/dashboard.jpg" width="30%" alt="Dashboard Screen" />
+  <img src="screenshots/add_expense.jpg" width="30%" alt="Add Expense Sheet" />
+  <img src="screenshots/analytics.jpg" width="30%" alt="Analytics Screen" />
 </div>
 
 ## Features
@@ -42,17 +42,20 @@ SpendLogger is a personal finance management app designed to help users track th
 ### Installation
 
 1. Clone the repository
+
 ```bash
 git clone <repository-url>
 cd logit
 ```
 
 2. Install dependencies
+
 ```bash
 flutter pub get
 ```
 
 3. Run the app
+
 ```bash
 flutter run
 ```
